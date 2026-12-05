@@ -23,7 +23,7 @@ Selected work from my [SaaS Maker directory](https://sassmaker.com/projects).
 - [RolePatch](https://rolepatch.com/) · [GitHub](https://github.com/Significant-Hobbies/rolepatch) — A guest resume-tailoring experiment with a reviewable diff and browser-local document exports.
 - [Karte](https://karte.cc/) · [GitHub](https://github.com/Significant-Hobbies/karte) — A creator-owned public profile that answers visitor questions and preserves context for better inbound.
 - [Sarthak Agrawal](https://sarthakagrawal.dev/) · [GitHub](https://github.com/Significant-Hobbies/portfolio) — Selected engineering case studies, technical writing and working project demonstrations.
-- [daddyrad](https://daddyrad.com/) — A native Mac workspace for storage cleanup, performance diagnosis, coding agents and browser activity.
+- [daddyrad](https://daddyrad.com/) · [GitHub](https://github.com/Significant-Hobbies/daddyrad-mac) — A native Mac workspace for storage cleanup, performance diagnosis, coding agents and browser activity.
 
 ### Current projects
 
@@ -34,7 +34,6 @@ Selected work from my [SaaS Maker directory](https://sassmaker.com/projects).
 - [LoopTV](https://tv.significanthobbies.com/) · [GitHub](https://github.com/Significant-Hobbies/looptv) — An experimental lean-back queue of curated science and other videos.
 - [SWE Interview Prep](https://learn.significanthobbies.com/) · [GitHub](https://github.com/Significant-Hobbies/swe-interview-prep) — A learning OS for software-engineering interview practice.
 - [Calorie](https://calorie.significanthobbies.com/) · [GitHub](https://github.com/Significant-Hobbies/calorie) — A private, local-first food, water, and weight journal with transparent timing guidance.
-- [Setline](https://setline.significanthobbies.com/) · [GitHub](https://github.com/Significant-Hobbies/setline) — An iOS-native training tracker that runs a written strength, cardio and mobility programme one set at a time and measures each exercise against an authored target.
 - [Starboard](https://starboard.codevetter.com/) · [GitHub](https://github.com/Codevetter/starboard) — Explore public GitHub repositories and related projects through a searchable discovery experiment.
 - [App Health](https://health.sassmaker.com/) · [GitHub](https://github.com/sass-maker/app-health) — Web analytics, product events, logs, and endpoint health in one workspace.
 - [Web Playables](https://idle.aliveville.com/) · [GitHub](https://github.com/Significant-Hobbies/web-playables) — Small browser-playable game experiments.
