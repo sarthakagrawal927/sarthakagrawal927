@@ -1,20 +1,27 @@
 # Sarthak Agrawal
 
-**Backend & Applied AI Engineer · India · Open to remote work**
+**Backend & Applied AI Engineer · India · Open to remote work with US teams**
 
-I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). At [FrontPage](https://front.page), I built the live market data pipeline as daily active users grew from 15K to 200K in 14 weeks.
+I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). Moving financial workflows to Temporal cut unexpected failures by **90%**. At [FrontPage](https://front.page), I built the Go and Kafka market data pipeline as the platform grew from **15K to 200K daily active users in 14 weeks**.
 
-## Selected engineering work
+[Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Backend-heavy full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
 
-- **[Backend systems](https://sarthakagrawal.dev/resume/backend)** — I moved financial workflows to Temporal, cutting unexpected failures by 90%. At FrontPage, I used Go, Kafka and Redis to stream live prices and preserve market data for replay.
-- **[Applied AI](https://sarthakagrawal.dev/resume)** — I built a bank statement importer that lets the model read transactions and uses Go to check the arithmetic. In testing, 893 of 895 transactions reconciled against the running balance.
-- **[Full-stack products](https://sarthakagrawal.dev/resume/full-stack)** — I shipped English and right-to-left Arabic layouts, migrated the web app from MUI to Tailwind and added a build check for untranslated text. I also integrated open banking with signed webhooks and Temporal sync jobs.
+## Engineering decisions
 
-## Two experiments you can run
+| System | What I built or changed |
+| --- | --- |
+| [Market data replay](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/market-data-replay.md) | I kept the tick history needed for replay separate from the live price stream. A price can move from 100 to 101 and back between screen refreshes. |
+| [Financial planning](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/financial-engine-checks.md) | A projection counted the same savings twice. I used plan replay and accounting checks to catch errors that passed unit tests. |
+| [File agent](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/distilling-a-file-agent.md) | I fine-tuned Qwen3-4B on 99 successful tool traces. Completion rose from **60% to 95% on 40 held-out file tasks**, with a cost to generalization. |
+| [Python ingestion](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/high-signal-generation-failures.md) | When **391 events produced zero drafts**, I separated editorial decisions from generation failures so the pipeline could decide when to retry. |
 
-**[Would you ship a router that scored 95.5%?](https://posttrainllm.com/evaluate-local-llm#pace-v8)** On 63 fresh synthetic cases, that score fell to 57.1%. See how the choice changes under different latency limits.
+## Two release decisions you can inspect
 
-**[What does a code review harness add?](https://codevetter.com/benchmark/)** Compare CodeVetter with a single model call on the same labeled examples. Inspect the bugs each caught and the false positives each produced.
+**[Would you ship a router that scored 95.5%?](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/router-holdout-shift.md)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off in PostTrainLLM](https://posttrainllm.com/evaluate-local-llm#pace-v8).
+
+**[Did the code review harness help?](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/measuring-code-review.md)** On the same synthetic examples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also produced 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
+
+*Engineering by Sarthak Agrawal, with team contributions credited in the articles. AI agents wrote the articles under my direction.*
 
 <!-- SAAS-MAKER-PROJECTS:START -->
 ## Start here
