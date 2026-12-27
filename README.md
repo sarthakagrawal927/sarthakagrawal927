@@ -1,11 +1,20 @@
 # Sarthak Agrawal
 
-**AI Infrastructure & Product Engineer** · India
-Backend + AI infrastructure at [Vault Wealth](https://vaultwealth.com) (Peak XV)
+**Backend & Applied AI Engineer · India · Open to remote work**
 
-I build the rails AI runs on—and the products that ride them. Previously, I worked on real-time pipelines, vector feeds, and RAG agents at [Front.Page](https://front.page) (YC S'21).
+I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). At [FrontPage](https://front.page), I built the live market data pipeline as daily active users grew from 15K to 200K in 14 weeks.
 
-These are independent products and research projects created and maintained by me.
+## Selected engineering work
+
+- **[Backend systems](https://sarthakagrawal.dev/resume/backend)** — I moved financial workflows to Temporal, cutting unexpected failures by 90%. At FrontPage, I used Go, Kafka and Redis to stream live prices and preserve market data for replay.
+- **[Applied AI](https://sarthakagrawal.dev/resume)** — I built a bank statement importer that lets the model read transactions and uses Go to check the arithmetic. In testing, 893 of 895 transactions reconciled against the running balance.
+- **[Full-stack products](https://sarthakagrawal.dev/resume/full-stack)** — I shipped English and right-to-left Arabic layouts, migrated the web app from MUI to Tailwind and added a build check for untranslated text. I also integrated open banking with signed webhooks and Temporal sync jobs.
+
+## Two experiments you can run
+
+**[Would you ship a router that scored 95.5%?](https://posttrainllm.com/evaluate-local-llm#pace-v8)** On 63 fresh synthetic cases, that score fell to 57.1%. See how the choice changes under different latency limits.
+
+**[What does a code review harness add?](https://codevetter.com/benchmark/)** Compare CodeVetter with a single model call on the same labeled examples. Inspect the bugs each caught and the false positives each produced.
 
 <!-- SAAS-MAKER-PROJECTS:START -->
 ## Start here
