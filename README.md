@@ -2,26 +2,31 @@
 
 **Backend & Applied AI Engineer · India · Open to remote work with US teams**
 
-I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). Moving financial workflows to Temporal cut unexpected failures by **90%**. At [FrontPage](https://front.page), I built the Go and Kafka market data pipeline as the platform grew from **15K to 200K daily active users in 14 weeks**.
+I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). I built the recommendation engine behind Vault’s **#1 source of advisor bookings** and shipped the React.js app in English and Arabic.
 
-[Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Backend-heavy full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
+At [FrontPage](https://front.page), I built the [Go and Kafka market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay) as the platform grew from **15K to 200K daily users in 14 weeks**. I also built Node.js services, a moderation agent that cut human intervention in support queries by **90%**, and a personalized feed that increased engagement by **40%**.
 
-## Engineering decisions
+[Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
 
-| System | What I built or changed |
+## Independent projects
+
+| Engineering question | What I built and how to inspect it |
 | --- | --- |
-| [Market data replay](https://sarthakagrawal.dev/blog/market-data-replay) | I kept the tick history needed for replay separate from the live price stream. A price can move from 100 to 101 and back between screen refreshes. |
-| [Financial planning](https://sarthakagrawal.dev/blog/financial-engine-checks) | A projection counted the same savings twice. I used plan replay and accounting checks to catch errors that passed unit tests. |
-| [File agent](https://sarthakagrawal.dev/blog/distilling-a-file-agent) | I fine-tuned Qwen3-4B on 99 successful tool traces. Completion rose from **60% to 95% on 40 held-out file tasks**, with a cost to generalization. |
-| [Python ingestion](https://sarthakagrawal.dev/blog/high-signal-generation-failures) | When **391 events produced zero drafts**, I separated editorial decisions from generation failures so the pipeline could decide when to retry. |
+| Can an agent specialize too far? | **[PostTrainLLM](https://sarthakagrawal.dev/blog/distilling-a-file-agent)** · After distillation, a 4B model solved 38/40 file tasks, up from 24. On 52 tasks in other domains it fell from 59.6% to 42.3%. [Training and evaluation notes](https://github.com/PostTrainLLM/posttrainllm/blob/main/docs/learn/tool-calling-frontier-parity.md) |
+| What happens when a model provider fails? | **[Free AI](https://github.com/sass-maker/free-ai/blob/main/src/state/health-do.ts)** · An OpenAI-compatible gateway checks which models support the request, tracks failures and temporarily skips unhealthy models. [Routing rules](https://github.com/sass-maker/free-ai#what-happens-when-a-free-provider-fails) |
+| Can I trace an answer back to its source? | **[Knowledge Base](https://github.com/sass-maker/knowledge-base/blob/main/cloudflare/worker/src/query.ts)** · Project-scoped retrieval returns ranked excerpts and citations. A separate check measures overlap between the answer and the retrieved text. |
+| Can an editor recover unsent work? | **[SWE Interview Prep](https://github.com/Significant-Hobbies/swe-interview-prep/blob/main/src/lib/recordSync.ts)** · The client saves pending changes before sending them. [Regression tests](https://github.com/Significant-Hobbies/swe-interview-prep/blob/main/docs/knowledge/exercise-persistence-qualification.md) cover switching exercises and restoring saved code without overwriting a fresh edit. |
+| Why did 391 events produce zero drafts? | **[High Signal](https://sarthakagrawal.dev/blog/high-signal-generation-failures)** · I separated Python ingestion from generation diagnostics so an outage and an editorial decision leave different evidence. |
 
-## Two release decisions you can inspect
+## Two experiments you can try
 
-**[Would you ship a router that scored 95.5%?](https://sarthakagrawal.dev/blog/router-holdout-shift)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off in PostTrainLLM](https://posttrainllm.com/evaluate-local-llm#pace-v8).
+**[Would you ship a router that scored 95.5%?](https://sarthakagrawal.dev/blog/router-holdout-shift)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off](https://posttrainllm.com/evaluate-local-llm#pace-v8) or [inspect the evaluation](https://github.com/PostTrainLLM/posttrainllm/blob/main/evals/everyday-benchmark/pace-intent-sealed-v1.md).
 
-**[Did the code review harness help?](https://sarthakagrawal.dev/blog/measuring-code-review)** On the same synthetic examples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also produced 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
+**[Did the review harness help?](https://sarthakagrawal.dev/blog/measuring-code-review)** On 27 synthetic code samples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also raised 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
 
-*Engineering by Sarthak Agrawal, with team contributions credited in the articles. AI agents wrote the articles under my direction.*
+[How we caught double-counted retirement savings at Vault](https://sarthakagrawal.dev/blog/financial-engine-checks) · [Try RolePatch’s résumé editor](https://rolepatch.com/)
+
+*The articles describe my engineering work and credit team contributions. AI agents wrote the articles under my direction.*
 
 <!-- SAAS-MAKER-PROJECTS:START -->
 ## Start here
