@@ -10,16 +10,16 @@ I own the Go backend for financial planning at [Vault Wealth](https://vaultwealt
 
 | System | What I built or changed |
 | --- | --- |
-| [Market data replay](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/market-data-replay.md) | I kept the tick history needed for replay separate from the live price stream. A price can move from 100 to 101 and back between screen refreshes. |
-| [Financial planning](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/financial-engine-checks.md) | A projection counted the same savings twice. I used plan replay and accounting checks to catch errors that passed unit tests. |
-| [File agent](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/distilling-a-file-agent.md) | I fine-tuned Qwen3-4B on 99 successful tool traces. Completion rose from **60% to 95% on 40 held-out file tasks**, with a cost to generalization. |
-| [Python ingestion](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/high-signal-generation-failures.md) | When **391 events produced zero drafts**, I separated editorial decisions from generation failures so the pipeline could decide when to retry. |
+| [Market data replay](https://sarthakagrawal.dev/blog/market-data-replay) | I kept the tick history needed for replay separate from the live price stream. A price can move from 100 to 101 and back between screen refreshes. |
+| [Financial planning](https://sarthakagrawal.dev/blog/financial-engine-checks) | A projection counted the same savings twice. I used plan replay and accounting checks to catch errors that passed unit tests. |
+| [File agent](https://sarthakagrawal.dev/blog/distilling-a-file-agent) | I fine-tuned Qwen3-4B on 99 successful tool traces. Completion rose from **60% to 95% on 40 held-out file tasks**, with a cost to generalization. |
+| [Python ingestion](https://sarthakagrawal.dev/blog/high-signal-generation-failures) | When **391 events produced zero drafts**, I separated editorial decisions from generation failures so the pipeline could decide when to retry. |
 
 ## Two release decisions you can inspect
 
-**[Would you ship a router that scored 95.5%?](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/router-holdout-shift.md)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off in PostTrainLLM](https://posttrainllm.com/evaluate-local-llm#pace-v8).
+**[Would you ship a router that scored 95.5%?](https://sarthakagrawal.dev/blog/router-holdout-shift)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off in PostTrainLLM](https://posttrainllm.com/evaluate-local-llm#pace-v8).
 
-**[Did the code review harness help?](https://github.com/Significant-Hobbies/portfolio/blob/main/src/content/blog/measuring-code-review.md)** On the same synthetic examples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also produced 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
+**[Did the code review harness help?](https://sarthakagrawal.dev/blog/measuring-code-review)** On the same synthetic examples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also produced 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
 
 *Engineering by Sarthak Agrawal, with team contributions credited in the articles. AI agents wrote the articles under my direction.*
 
