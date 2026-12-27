@@ -2,9 +2,13 @@
 
 **Backend & Applied AI Engineer · India · Open to remote work with US teams**
 
-I own the Go backend for financial planning at [Vault Wealth](https://vaultwealth.com). I built the recommendation engine behind Vault’s **#1 source of advisor bookings** and shipped the React.js app in English and Arabic.
+I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). People finished a financial plan, saw a score and left. I built the recommendation engine that gave them a next step. Its detail pages became Vault’s **#1 source of advisor bookings**. I also shipped the React.js app in English and right-to-left Arabic.
 
-At [FrontPage](https://front.page), I built the [Go and Kafka market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay) as the platform grew from **15K to 200K daily users in 14 weeks**. I also built Node.js services, a moderation agent that cut human intervention in support queries by **90%**, and a personalized feed that increased engagement by **40%**.
+At [FrontPage](https://front.page), I built Node.js services and three systems you can explore here.
+
+- **[Moderation agent](https://sarthakagrawal.dev/work/rag-agents)** — I combined retrieval, policy checks and human escalation. Human intervention in support queries fell **90%**.
+- **[Personalized feed](https://sarthakagrawal.dev/work/vector-feeds)** — I updated user preferences from live events and ranked posts using BERT and Milvus. Home-feed engagement rose **40%**.
+- **[Market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay)** — I used Go and Kafka to preserve every tick for replay while traders saw the latest price. The platform grew from **15K to 200K daily users in 14 weeks**.
 
 [Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
 
