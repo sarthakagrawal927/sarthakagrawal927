@@ -7,10 +7,12 @@ I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). Peo
 At [FrontPage](https://front.page), I built Node.js services and three systems you can explore here.
 
 - **[Moderation agent](https://sarthakagrawal.dev/work/rag-agents)** — I combined retrieval, policy checks and human escalation. Human intervention in support queries fell **90%**.
-- **[Personalized feed](https://sarthakagrawal.dev/work/vector-feeds)** — I updated user preferences from live events and ranked posts using BERT and Milvus. Home-feed engagement rose **40%**.
+- **[Personalized feed](https://sarthakagrawal.dev/work/vector-feeds)** — I updated user preferences from live events and ranked posts using BERT and Milvus. Feed swipes stayed flat. We moved recommendations to post detail pages, where visits rose **2.4×**.
 - **[Market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay)** — I used Go and Kafka to preserve every tick for replay while traders saw the latest price. The platform grew from **15K to 200K daily users in 14 weeks**.
 
 [Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
+
+I also co-founded [Stumble App](https://www.linkedin.com/company/stumble-app/) part-time. I built the Node.js backend with Redis GEO and PostgreSQL and contributed to the Flutter app through private beta. Our Y Combinator Winter 2024 application ranked in the top 10% reviewed.
 
 ## Independent projects
 
