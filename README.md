@@ -6,13 +6,13 @@ I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). Peo
 
 At [FrontPage](https://front.page), I built Node.js services and three systems you can explore here.
 
-- **[Moderation agent](https://sarthakagrawal.dev/work/rag-agents)** — I combined retrieval, policy checks and human escalation. Human intervention in support queries fell **90%**.
+- **[Moderation agent](https://sarthakagrawal.dev/work/rag-agents)** — I combined retrieval, policy checks and human escalation. Queries reaching human moderators fell **90–95%**.
 - **[Personalized feed](https://sarthakagrawal.dev/work/vector-feeds)** — I updated user preferences from live events and ranked posts using BERT and Milvus. Feed swipes stayed flat. We moved recommendations to post detail pages, where visits rose **2.4×**.
-- **[Market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay)** — I used Go and Kafka to preserve every tick for replay while traders saw the latest price. The platform grew from **15K to 200K daily users in 14 weeks**.
+- **[Market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay)** — I used Go and Kafka to preserve every tick for replay while traders saw the latest price. The platform grew from **15K to 200K daily users**.
 
 [Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
 
-I also co-founded [Stumble App](https://www.linkedin.com/company/stumble-app/) part-time. I built the Node.js backend with Redis GEO and PostgreSQL and contributed to the Flutter app through private beta. Our Y Combinator Winter 2024 application ranked in the top 10% reviewed.
+I also co-founded [Stumble App](https://sarthakagrawal.dev/work/stumble) part-time. I built the Node.js backend with Redis GEO and PostgreSQL and contributed to the Flutter app through private beta. Our Y Combinator Winter 2024 application ranked in the top 10% reviewed.
 
 ## Independent projects
 
@@ -30,7 +30,7 @@ I also co-founded [Stumble App](https://www.linkedin.com/company/stumble-app/) p
 
 **[Did the review harness help?](https://sarthakagrawal.dev/blog/measuring-code-review)** On 27 synthetic code samples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also raised 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
 
-[How we caught double-counted retirement savings at Vault](https://sarthakagrawal.dev/blog/financial-engine-checks) · [Try RolePatch’s résumé editor](https://rolepatch.com/)
+[How Pace keeps late replies out of the next turn](https://github.com/HeyPace/pace/blob/main/docs/knowledge/learnings/runtime-traces.md) · [Try RolePatch’s résumé editor](https://rolepatch.com/)
 
 *The articles describe my engineering work and credit team contributions. AI agents wrote the articles under my direction.*
 
