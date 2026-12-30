@@ -67,4 +67,4 @@ Go · TypeScript/Node.js · Python · Rust · Kafka · Temporal · Postgres · C
 
 </details>
 
-*AI agents help me maintain this profile and write up my engineering work.*
+*AI agents help me maintain this profile.*
