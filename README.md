@@ -1,38 +1,21 @@
 # Sarthak Agrawal
 
-**Backend & Applied AI Engineer · India · Open to remote work with US teams**
+**Backend & Applied AI Engineer** · India · Open to remote roles with US teams
 
-I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). People finished a financial plan, saw a score and left. I built the recommendation engine that gave them a next step. Its detail pages became Vault’s **#1 source of advisor bookings**. I also shipped the React.js app in English and right-to-left Arabic.
+I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). I built the recommendation engine behind our leading source of advisor bookings and the internal version of Vera, a Slack assistant for financial advisors.
 
-At [FrontPage](https://front.page), I built Node.js services and three systems you can explore here.
+At FrontPage I built [market data systems](https://sarthakagrawal.dev/blog/market-data-replay) as the platform grew from 15,000 to 200,000 daily users. I also built the [moderation agent](https://sarthakagrawal.dev/work/rag-agents) and [personalized ranking](https://sarthakagrawal.dev/work/vector-feeds). I was **Co-Founder & CTO** of [Stumble](https://sarthakagrawal.dev/work/stumble), a part-time venture we took to private beta.
 
-- **[Moderation agent](https://sarthakagrawal.dev/work/rag-agents)** — I combined retrieval, policy checks and human escalation. Queries reaching human moderators fell **90–95%**.
-- **[Personalized feed](https://sarthakagrawal.dev/work/vector-feeds)** — I updated user preferences from live events and ranked posts using BERT and Milvus. Feed swipes stayed flat. We moved recommendations to post detail pages, where visits rose **2.4×**.
-- **[Market data pipeline](https://sarthakagrawal.dev/blog/market-data-replay)** — I used Go and Kafka to preserve every tick for replay while traders saw the latest price. The platform grew from **15K to 200K daily users**.
+[Portfolio](https://sarthakagrawal.dev) · [Résumé](https://sarthakagrawal.dev/resume) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
 
-[Backend résumé](https://sarthakagrawal.dev/resume/backend) · [Applied AI résumé](https://sarthakagrawal.dev/resume) · [Full-stack résumé](https://sarthakagrawal.dev/resume/full-stack) · [LinkedIn](https://www.linkedin.com/in/sarthakagrawal927/)
+## Three engineering decisions
 
-I also co-founded [Stumble App](https://sarthakagrawal.dev/work/stumble) part-time. I built the Node.js backend with Redis GEO and PostgreSQL and contributed to the Flutter app through private beta. Our Y Combinator Winter 2024 application ranked in the top 10% reviewed.
+- **[PostTrainLLM](https://github.com/PostTrainLLM/posttrainllm/blob/main/docs/learn/tool-calling-frontier-parity.md)** — A distilled 4B model solved 38 of 40 file tasks, up from 24. On 52 tasks in other domains it fell from 59.6% to 42.3%. I’d keep it specialized.
+- **[Pace](https://github.com/HeyPace/pace/blob/main/leanring-buddyTests/PaceTurnLeaseTests.swift)** — Cancelling a request can leave a late response in flight. A turn identifier prevents the old response from taking over the next conversation turn.
+- **[CodeVetter](https://github.com/Codevetter/codevetter/blob/main/evidence/verification/native-cross-review-2026-09-02.md)** — On 27 synthetic cases, a second reviewer caught one more labeled defect but added 53 findings. That’s why dual review stays optional.
 
-## Independent projects
-
-| Engineering question | What I built and how to inspect it |
-| --- | --- |
-| Can an agent specialize too far? | **[PostTrainLLM](https://sarthakagrawal.dev/blog/distilling-a-file-agent)** · After distillation, a 4B model solved 38/40 file tasks, up from 24. On 52 tasks in other domains it fell from 59.6% to 42.3%. [Training and evaluation notes](https://github.com/PostTrainLLM/posttrainllm/blob/main/docs/learn/tool-calling-frontier-parity.md) |
-| What happens when a model provider fails? | **[Free AI](https://github.com/sass-maker/free-ai/blob/main/src/state/health-do.ts)** · An OpenAI-compatible gateway checks which models support the request, tracks failures and temporarily skips unhealthy models. [Routing rules](https://github.com/sass-maker/free-ai#what-happens-when-a-free-provider-fails) |
-| Can I trace an answer back to its source? | **[Knowledge Base](https://github.com/sass-maker/knowledge-base/blob/main/cloudflare/worker/src/query.ts)** · Project-scoped retrieval returns ranked excerpts and citations. A separate check measures overlap between the answer and the retrieved text. |
-| Can an editor recover unsent work? | **[SWE Interview Prep](https://github.com/Significant-Hobbies/swe-interview-prep/blob/main/src/lib/recordSync.ts)** · The client saves pending changes before sending them. [Regression tests](https://github.com/Significant-Hobbies/swe-interview-prep/blob/main/docs/knowledge/exercise-persistence-qualification.md) cover switching exercises and restoring saved code without overwriting a fresh edit. |
-| Why did 391 events produce zero drafts? | **[High Signal](https://sarthakagrawal.dev/blog/high-signal-generation-failures)** · I separated Python ingestion from generation diagnostics so an outage and an editorial decision leave different evidence. |
-
-## Two experiments you can try
-
-**[Would you ship a router that scored 95.5%?](https://sarthakagrawal.dev/blog/router-holdout-shift)** I rejected it after accuracy fell to **57.1% on 63 fresh synthetic cases**. [Try the latency trade-off](https://posttrainllm.com/evaluate-local-llm#pace-v8) or [inspect the evaluation](https://github.com/PostTrainLLM/posttrainllm/blob/main/evals/everyday-benchmark/pace-intent-sealed-v1.md).
-
-**[Did the review harness help?](https://sarthakagrawal.dev/blog/measuring-code-review)** On 27 synthetic code samples, CodeVetter caught **29 of 29 labeled bugs** versus 27 for a single model call. It also raised 29 false positives. [Compare the reviews](https://codevetter.com/benchmark/).
-
-[How Pace keeps late replies out of the next turn](https://github.com/HeyPace/pace/blob/main/docs/knowledge/learnings/runtime-traces.md) · [Try RolePatch’s résumé editor](https://rolepatch.com/)
-
-*The articles describe my engineering work and credit team contributions. AI agents wrote the articles under my direction.*
+<details>
+<summary>More projects, technical writing and tools</summary>
 
 <!-- SAAS-MAKER-PROJECTS:START -->
 ## Start here
@@ -82,6 +65,6 @@ Selected work from my [SaaS Maker directory](https://sassmaker.com/projects).
 
 Go · TypeScript/Node.js · Python · Rust · Kafka · Temporal · Postgres · ClickHouse · Redis · vector search · RAG · Cloudflare Workers
 
-## Find me
+</details>
 
-[sarthakagrawal.dev](https://sarthakagrawal.dev) · [@sarthakcodes](https://x.com/sarthakcodes) · [LinkedIn](https://linkedin.com/in/sarthakagrawal927)
+*AI agents help me maintain this profile and write up my engineering work.*
