@@ -1,6 +1,6 @@
 # Sarthak Agrawal
 
-**Backend & Applied AI Engineer** · India · Open to remote roles with US teams
+**Backend & Applied AI Engineer** · India
 
 I own the Go backend for Polaris at [Vault Wealth](https://vaultwealth.com). I built the recommendation engine behind our leading source of advisor bookings and the internal version of Vera, a Slack assistant for financial advisors.
 
